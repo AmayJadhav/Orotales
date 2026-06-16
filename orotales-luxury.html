@@ -1,0 +1,2395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Oro Tales – Premium Jewelry Reconstruction & Customization Studio in Gurgaon. Transform heirloom & old jewelry into stunning bespoke pieces. Expert restoration, redesigning, recasting & customization." />
+  <meta name="keywords" content="jewelry reconstruction Gurgaon, jewelry restoration, jewelry customization, gold jewelry redesign, heirloom jewelry, jewelry recasting, bespoke jewelry India" />
+  <meta name="author" content="Oro Tales" />
+  <meta property="og:title" content="Oro Tales – Jewelry Reconstruction & Customization Studio" />
+  <meta property="og:description" content="Transform your old jewelry into timeless luxury pieces. Expert restoration, redesigning & customization in Gurgaon." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://orotales.com" />
+  <title>Oro Tales | Premium Jewelry Reconstruction & Customization Studio</title>
+  <link rel="icon" type="image/png" href="https://orotales.com/wp-content/uploads/2022/10/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* ═══════════════════════════════════════════
+       TOKENS & RESET
+    ═══════════════════════════════════════════ */
+    :root {
+      --maroon:   #6B0F1A;
+      --maroon-d: #4a0a12;
+      --maroon-l: #8a1525;
+      --gold:     #D4AF37;
+      --gold-l:   #e8cc6a;
+      --gold-d:   #a88a25;
+      --black:    #111111;
+      --white:    #FFFFFF;
+      --off-white:#FAF7F2;
+      --gray:     #6c6c6c;
+      --light:    #f0ebe3;
+
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body:    'Jost', sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 40px;
+
+      --shadow-gold: 0 8px 40px rgba(212,175,55,0.18);
+      --shadow-card: 0 4px 32px rgba(17,17,17,0.10);
+      --shadow-deep: 0 20px 60px rgba(17,17,17,0.18);
+
+      --transition: 0.38s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      background: var(--white);
+      color: var(--black);
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ═══════════════════════════════════════════
+       UTILITY
+    ═══════════════════════════════════════════ */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section-pad { padding: 100px 0; }
+    .section-pad-sm { padding: 70px 0; }
+
+    .gold-line {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 16px;
+    }
+    .gold-line span {
+      display: block; height: 1px; width: 48px; background: var(--gold);
+    }
+    .gold-line em {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 0.95rem;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--black);
+    }
+    .section-title.light { color: var(--white); }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-d));
+      color: var(--black);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 16px 36px;
+      border-radius: 2px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-primary::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: rgba(255,255,255,0.15);
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .btn-primary:hover::after { opacity: 1; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(212,175,55,0.4); }
+
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: transparent;
+      color: var(--gold);
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 15px 34px;
+      border: 1.5px solid var(--gold);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+    .btn-outline:hover {
+      background: var(--gold);
+      color: var(--black);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(212,175,55,0.3);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-36px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(36px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    /* ═══════════════════════════════════════════
+       PRELOADER
+    ═══════════════════════════════════════════ */
+    #preloader {
+      position: fixed; inset: 0;
+      background: var(--black);
+      z-index: 9999;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    #preloader.hide { opacity: 0; visibility: hidden; }
+    .preloader-logo {
+      font-family: var(--font-display);
+      font-size: 2.4rem;
+      color: var(--gold);
+      letter-spacing: 0.2em;
+      margin-bottom: 32px;
+      font-weight: 300;
+    }
+    .preloader-bar {
+      width: 180px; height: 1px;
+      background: rgba(212,175,55,0.2);
+      position: relative; overflow: hidden;
+    }
+    .preloader-bar::after {
+      content: '';
+      position: absolute; left: -100%; top: 0;
+      width: 100%; height: 100%;
+      background: var(--gold);
+      animation: preload 1.4s ease forwards;
+    }
+    @keyframes preload {
+      to { left: 100%; }
+    }
+
+    /* ═══════════════════════════════════════════
+       NAVIGATION
+    ═══════════════════════════════════════════ */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 22px 0;
+      transition: background 0.4s ease, padding 0.4s ease, box-shadow 0.4s ease;
+    }
+    #navbar.scrolled {
+      background: rgba(17,17,17,0.97);
+      backdrop-filter: blur(18px);
+      padding: 14px 0;
+      box-shadow: 0 2px 30px rgba(0,0,0,0.3);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      color: var(--gold);
+      letter-spacing: 0.18em;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .nav-logo span { display: block; font-size: 0.55rem; letter-spacing: 0.35em; color: rgba(212,175,55,0.7); margin-top: 2px; font-family: var(--font-body); font-weight: 300; text-transform: uppercase; }
+    .nav-links {
+      display: flex; align-items: center; gap: 36px;
+    }
+    .nav-links a {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.85);
+      transition: color 0.25s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute; bottom: -4px; left: 0; right: 0;
+      height: 1px; background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold), var(--gold-d)) !important;
+      color: var(--black) !important;
+      padding: 10px 24px !important;
+      border-radius: 2px;
+      font-weight: 600 !important;
+    }
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { opacity: 0.88; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column; gap: 5px; cursor: pointer; padding: 4px;
+    }
+    .hamburger span {
+      display: block; width: 26px; height: 1.5px;
+      background: var(--gold); transition: var(--transition);
+    }
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 4px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -4px); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed; inset: 0;
+      background: rgba(17,17,17,0.98);
+      backdrop-filter: blur(20px);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 36px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--white);
+      font-style: italic;
+      transition: color 0.25s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+
+    /* ═══════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      background: var(--black);
+      position: relative;
+      overflow: hidden;
+      display: flex; align-items: center;
+    }
+    .hero-bg-pattern {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 65% 50%, rgba(107,15,26,0.45) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(212,175,55,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-ornament {
+      position: absolute;
+      border: 1px solid rgba(212,175,55,0.12);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-ornament-1 { width: 600px; height: 600px; top: -200px; right: -100px; }
+    .hero-ornament-2 { width: 300px; height: 300px; bottom: 80px; left: 80px; border-color: rgba(212,175,55,0.06); }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      min-height: 100vh;
+      gap: 60px;
+      position: relative; z-index: 2;
+    }
+    .hero-content { padding-top: 80px; }
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 28px;
+    }
+    .hero-eyebrow span { display: block; width: 48px; height: 1px; background: var(--gold); }
+    .hero-eyebrow em {
+      font-family: var(--font-body);
+      font-style: normal;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 5.5vw, 5.2rem);
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+    .hero-title .accent {
+      color: var(--gold);
+      font-style: italic;
+    }
+    .hero-title .maroon-text { color: #c94456; }
+    .hero-subtitle {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      font-weight: 300;
+      color: rgba(255,255,255,0.55);
+      font-style: italic;
+      margin-bottom: 28px;
+    }
+    .hero-desc {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.65);
+      max-width: 480px;
+      line-height: 1.8;
+      margin-bottom: 44px;
+    }
+    .hero-ctas { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 56px; }
+
+    .hero-stats {
+      display: flex; gap: 36px; flex-wrap: wrap;
+      padding-top: 36px;
+      border-top: 1px solid rgba(212,175,55,0.18);
+    }
+    .hero-stat {}
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-top: 4px;
+    }
+
+    /* Hero image side */
+    .hero-image-wrap {
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      height: 100vh;
+    }
+    .hero-image-bg {
+      position: absolute;
+      width: 420px; height: 580px;
+      background: linear-gradient(160deg, var(--maroon) 0%, var(--maroon-d) 100%);
+      border-radius: 200px 200px 180px 180px;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .hero-image-gold-ring {
+      position: absolute;
+      width: 460px; height: 620px;
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 210px 210px 190px 190px;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      animation: floatRing 6s ease-in-out infinite;
+    }
+    @keyframes floatRing {
+      0%,100% { transform: translate(-50%,-50%) scale(1); }
+      50% { transform: translate(-50%,-52%) scale(1.012); }
+    }
+    .hero-model-img {
+      position: relative; z-index: 2;
+      width: 390px;
+      height: 570px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 190px 190px 170px 170px;
+      filter: brightness(0.95) contrast(1.05);
+      animation: floatModel 6s ease-in-out infinite;
+    }
+    @keyframes floatModel {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    .hero-badge {
+      position: absolute;
+      background: rgba(17,17,17,0.85);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: var(--radius-md);
+      padding: 14px 20px;
+      z-index: 3;
+    }
+    .hero-badge-left {
+      left: -30px; bottom: 140px;
+    }
+    .hero-badge-right {
+      right: -20px; top: 160px;
+    }
+    .hero-badge-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 4px;
+    }
+    .hero-badge-value {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+    .hero-badge-sub {
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.6);
+      margin-top: 2px;
+    }
+
+    /* Scroll indicator */
+    .scroll-indicator {
+      position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+      z-index: 2;
+    }
+    .scroll-indicator span {
+      font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+    }
+    .scroll-line {
+      width: 1px; height: 48px;
+      background: linear-gradient(to bottom, rgba(212,175,55,0.7), transparent);
+      animation: scrollLine 2s ease-in-out infinite;
+    }
+    @keyframes scrollLine {
+      0% { opacity: 0; transform: scaleY(0); transform-origin: top; }
+      50% { opacity: 1; transform: scaleY(1); }
+      100% { opacity: 0; transform: scaleY(0); transform-origin: bottom; }
+    }
+
+    /* ═══════════════════════════════════════════
+       TRUST BAR
+    ═══════════════════════════════════════════ */
+    #trust-bar {
+      background: var(--off-white);
+      padding: 28px 0;
+      border-top: 1px solid rgba(212,175,55,0.15);
+      border-bottom: 1px solid rgba(212,175,55,0.15);
+    }
+    .trust-inner {
+      display: flex; align-items: center; justify-content: center;
+      gap: 48px; flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .trust-icon {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-d));
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.9rem; color: var(--black);
+      flex-shrink: 0;
+    }
+    .trust-text-wrap {}
+    .trust-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--black);
+    }
+    .trust-sub {
+      font-size: 0.72rem;
+      color: var(--gray);
+      margin-top: 1px;
+    }
+    .trust-divider {
+      width: 1px; height: 32px;
+      background: rgba(0,0,0,0.1);
+    }
+
+    /* ═══════════════════════════════════════════
+       ABOUT
+    ═══════════════════════════════════════════ */
+    #about { background: var(--white); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .about-image-wrap { position: relative; }
+    .about-img-main {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      display: block;
+    }
+    .about-img-accent {
+      position: absolute;
+      bottom: -36px; right: -36px;
+      width: 220px; height: 220px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      border: 6px solid var(--white);
+      box-shadow: var(--shadow-card);
+    }
+    .about-img-placeholder {
+      width: 100%;
+      aspect-ratio: 4/5;
+      background: linear-gradient(135deg, var(--maroon) 0%, var(--maroon-d) 50%, #2a0208 100%);
+      border-radius: var(--radius-lg);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 16px;
+    }
+    .about-img-placeholder i { font-size: 4rem; color: rgba(212,175,55,0.35); }
+    .about-img-placeholder span {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: rgba(212,175,55,0.55);
+      font-style: italic;
+    }
+    .about-years-badge {
+      position: absolute;
+      bottom: -28px; right: -28px;
+      width: 130px; height: 130px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-d));
+      border-radius: 50%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      box-shadow: 0 8px 30px rgba(212,175,55,0.35);
+    }
+    .about-years-badge .num {
+      font-family: var(--font-display);
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--black);
+      line-height: 1;
+    }
+    .about-years-badge .lbl {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--black);
+      text-align: center;
+    }
+
+    .about-content {}
+    .about-desc {
+      font-size: 1.05rem;
+      color: var(--gray);
+      line-height: 1.85;
+      margin-bottom: 28px;
+    }
+    .about-founder {
+      display: flex; align-items: center; gap: 20px;
+      padding: 24px;
+      background: var(--off-white);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 32px 0;
+    }
+    .founder-avatar {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--maroon), var(--maroon-d));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.6rem; color: var(--gold);
+      flex-shrink: 0;
+    }
+    .founder-name {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--black);
+    }
+    .founder-title {
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 3px;
+    }
+    .about-values {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 16px; margin-top: 36px;
+    }
+    .about-value-item {
+      display: flex; align-items: flex-start; gap: 12px;
+    }
+    .about-value-item i {
+      color: var(--gold); margin-top: 3px; font-size: 0.9rem; flex-shrink: 0;
+    }
+    .about-value-item span { font-size: 0.9rem; color: var(--black); font-weight: 500; }
+
+    /* ═══════════════════════════════════════════
+       SERVICES
+    ═══════════════════════════════════════════ */
+    #services { background: var(--black); }
+    .services-header { text-align: center; margin-bottom: 64px; }
+    .services-desc {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,0.55);
+      max-width: 580px; margin: 18px auto 0;
+      line-height: 1.8;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(212,175,55,0.12);
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(160deg, rgba(107,15,26,0.25) 0%, transparent 70%);
+      opacity: 0;
+      transition: var(--transition);
+    }
+    .service-card:hover { border-color: rgba(212,175,55,0.45); transform: translateY(-6px); box-shadow: var(--shadow-gold); }
+    .service-card:hover::before { opacity: 1; }
+
+    .service-icon {
+      width: 72px; height: 72px;
+      margin: 0 auto 24px;
+      background: linear-gradient(135deg, rgba(212,175,55,0.12), rgba(212,175,55,0.06));
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.6rem; color: var(--gold);
+      transition: var(--transition);
+    }
+    .service-card:hover .service-icon {
+      background: linear-gradient(135deg, var(--gold), var(--gold-d));
+      color: var(--black);
+      border-color: transparent;
+    }
+    .service-name {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+    .service-desc {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.7;
+    }
+    .service-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 22px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      transition: gap 0.25s;
+    }
+    .service-card:hover .service-link { gap: 10px; }
+
+    /* ═══════════════════════════════════════════
+       WHY CHOOSE US
+    ═══════════════════════════════════════════ */
+    #why {
+      background: var(--off-white);
+      position: relative; overflow: hidden;
+    }
+    #why::before {
+      content: '';
+      position: absolute; right: -200px; top: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(107,15,26,0.06) 0%, transparent 70%);
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .why-features {
+      display: grid; gap: 28px;
+    }
+    .why-feature {
+      display: flex; gap: 20px;
+      padding: 24px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+    }
+    .why-feature:hover { transform: translateX(6px); box-shadow: var(--shadow-deep); }
+    .why-feature-icon {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--maroon), var(--maroon-l));
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; color: var(--gold);
+      flex-shrink: 0;
+    }
+    .why-feature-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--black);
+      margin-bottom: 6px;
+    }
+    .why-feature-desc { font-size: 0.88rem; color: var(--gray); line-height: 1.6; }
+
+    .why-visual {
+      background: linear-gradient(160deg, var(--maroon) 0%, var(--maroon-d) 60%, #1a0307 100%);
+      border-radius: var(--radius-xl);
+      padding: 56px 44px;
+      position: relative; overflow: hidden;
+    }
+    .why-visual::before {
+      content: '';
+      position: absolute; top: -60px; right: -60px;
+      width: 280px; height: 280px;
+      background: radial-gradient(circle, rgba(212,175,55,0.12), transparent 70%);
+    }
+    .why-visual-title {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+    .why-visual-title em { color: var(--gold); font-style: italic; }
+    .why-visual-sub {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 40px;
+      letter-spacing: 0.06em;
+    }
+    .why-testimonial-mini {
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(212,175,55,0.2);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    .why-stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 10px; }
+    .why-quote {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+    .why-author { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+    .why-certif {
+      display: flex; align-items: center; gap: 14px;
+      padding: 16px 20px;
+      background: rgba(212,175,55,0.1);
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: var(--radius-sm);
+    }
+    .why-certif i { color: var(--gold); font-size: 1.3rem; }
+    .why-certif span { font-size: 0.85rem; color: rgba(255,255,255,0.75); }
+
+    /* ═══════════════════════════════════════════
+       PROCESS
+    ═══════════════════════════════════════════ */
+    #process { background: var(--white); }
+    .process-header { text-align: center; margin-bottom: 64px; }
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 36px; left: 10%; right: 10%;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), var(--gold), transparent);
+      z-index: 0;
+    }
+    .process-step {
+      text-align: center;
+      padding: 0 16px;
+      position: relative; z-index: 1;
+    }
+    .step-circle {
+      width: 72px; height: 72px;
+      background: var(--white);
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      margin: 0 auto 24px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--gold);
+      transition: var(--transition);
+      position: relative;
+    }
+    .process-step:hover .step-circle {
+      background: var(--gold);
+      color: var(--black);
+      box-shadow: 0 0 0 8px rgba(212,175,55,0.12);
+    }
+    .step-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--black);
+      margin-bottom: 8px;
+    }
+    .step-desc { font-size: 0.83rem; color: var(--gray); line-height: 1.6; }
+
+    /* ═══════════════════════════════════════════
+       BEFORE/AFTER GALLERY
+    ═══════════════════════════════════════════ */
+    #gallery { background: var(--black); }
+    .gallery-header { text-align: center; margin-bottom: 56px; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      cursor: pointer;
+    }
+    .gallery-item-placeholder {
+      width: 100%; height: 100%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px;
+      transition: var(--transition);
+    }
+    .gallery-item-placeholder i {
+      font-size: 2.5rem;
+      color: rgba(212,175,55,0.45);
+    }
+    .gallery-item-placeholder span {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.35);
+      text-align: center;
+      padding: 0 20px;
+    }
+    .g1 { background: linear-gradient(135deg, #2d0a10, #4a1020); }
+    .g2 { background: linear-gradient(135deg, #1a1200, #3d2f00); }
+    .g3 { background: linear-gradient(135deg, #0d1a2d, #1a3050); }
+    .g4 { background: linear-gradient(135deg, #1a1a0d, #353520); }
+    .g5 { background: linear-gradient(135deg, #2d1a00, #4a2f00); }
+    .g6 { background: linear-gradient(135deg, #1a0d1a, #350035); }
+
+    .gallery-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(107,15,26,0.85) 0%, transparent 60%);
+      opacity: 0;
+      transition: var(--transition);
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 24px;
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-item:hover .gallery-item-placeholder { transform: scale(1.04); }
+    .gallery-overlay-text {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--white);
+      font-style: italic;
+    }
+    .gallery-overlay-sub { font-size: 0.78rem; color: var(--gold); margin-top: 4px; letter-spacing: 0.1em; text-transform: uppercase; }
+
+    .gallery-note {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.4);
+      font-style: italic;
+      font-family: var(--font-display);
+    }
+
+    /* Before/After cards */
+    .ba-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 56px;
+    }
+    .ba-card {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(212,175,55,0.12);
+    }
+    .ba-images {
+      display: grid; grid-template-columns: 1fr 1fr;
+      position: relative;
+    }
+    .ba-label {
+      position: absolute; top: 14px;
+      font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 2px;
+    }
+    .ba-before { left: 14px; background: rgba(107,15,26,0.85); color: var(--white); }
+    .ba-after  { right: 14px; background: rgba(212,175,55,0.9); color: var(--black); }
+    .ba-img-placeholder {
+      aspect-ratio: 1/1;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .ba-img-placeholder i { font-size: 2rem; color: rgba(212,175,55,0.3); }
+    .ba-info { padding: 20px 24px; }
+    .ba-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    .ba-desc { font-size: 0.83rem; color: rgba(255,255,255,0.45); }
+
+    /* ═══════════════════════════════════════════
+       TESTIMONIALS
+    ═══════════════════════════════════════════ */
+    #testimonials { background: var(--off-white); }
+    .testimonials-header { text-align: center; margin-bottom: 56px; }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      box-shadow: var(--shadow-card);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .testimonial-card::before {
+      content: '\201C';
+      position: absolute; top: -10px; right: 28px;
+      font-family: var(--font-display);
+      font-size: 8rem;
+      color: rgba(107,15,26,0.06);
+      line-height: 1;
+      pointer-events: none;
+    }
+    .testimonial-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-deep); }
+    .testimonial-stars { color: var(--gold); font-size: 0.85rem; margin-bottom: 18px; }
+    .testimonial-text {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--black);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .testimonial-author {
+      display: flex; align-items: center; gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid var(--light);
+    }
+    .author-avatar {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--maroon), var(--maroon-d));
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 1rem;
+      font-family: var(--font-display); font-weight: 600;
+    }
+    .author-name {
+      font-weight: 600; font-size: 0.9rem; color: var(--black);
+    }
+    .author-loc { font-size: 0.78rem; color: var(--gray); margin-top: 2px; }
+
+    /* ═══════════════════════════════════════════
+       FAQ
+    ═══════════════════════════════════════════ */
+    #faq { background: var(--white); }
+    .faq-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: start;
+    }
+    .faq-visual {
+      background: linear-gradient(160deg, var(--maroon) 0%, var(--maroon-d) 100%);
+      border-radius: var(--radius-xl);
+      padding: 56px 44px;
+      position: sticky; top: 120px;
+    }
+    .faq-visual-title {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+    .faq-visual-title em { color: var(--gold); font-style: italic; }
+    .faq-visual-desc { font-size: 0.9rem; color: rgba(255,255,255,0.6); line-height: 1.8; margin-bottom: 36px; }
+    .faq-contact-detail {
+      display: flex; align-items: center; gap: 14px; margin-bottom: 16px;
+    }
+    .faq-contact-detail i { color: var(--gold); font-size: 1rem; width: 20px; }
+    .faq-contact-detail span { font-size: 0.9rem; color: rgba(255,255,255,0.7); }
+
+    .faq-list { display: grid; gap: 14px; }
+    .faq-item {
+      border: 1px solid rgba(0,0,0,0.08);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 22px 26px;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--black);
+      background: var(--white);
+      text-align: left;
+      transition: background 0.25s, color 0.25s;
+      gap: 20px;
+    }
+    .faq-question:hover { background: var(--off-white); color: var(--maroon); }
+    .faq-question.active { background: var(--maroon); color: var(--white); }
+    .faq-chevron {
+      font-size: 0.85rem; flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+    .faq-question.active .faq-chevron { transform: rotate(180deg); color: var(--gold); }
+    .faq-answer {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      background: var(--off-white);
+    }
+    .faq-answer.open { max-height: 300px; }
+    .faq-answer p { padding: 20px 26px; font-size: 0.92rem; color: var(--gray); line-height: 1.8; }
+
+    /* ═══════════════════════════════════════════
+       CONTACT / INQUIRY FORM
+    ═══════════════════════════════════════════ */
+    #contact {
+      background: var(--black);
+      position: relative; overflow: hidden;
+    }
+    #contact::before {
+      content: '';
+      position: absolute; left: -300px; bottom: -300px;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(107,15,26,0.3), transparent 70%);
+      pointer-events: none;
+    }
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .contact-info {}
+    .contact-tagline {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.55);
+      margin: 16px 0 40px;
+      line-height: 1.7;
+    }
+    .contact-details { display: grid; gap: 22px; }
+    .contact-detail {
+      display: flex; gap: 18px; align-items: flex-start;
+    }
+    .cd-icon {
+      width: 46px; height: 46px;
+      background: rgba(212,175,55,0.1);
+      border: 1px solid rgba(212,175,55,0.2);
+      border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .cd-label { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 4px; }
+    .cd-value { font-size: 0.95rem; color: var(--white); font-weight: 400; }
+    .cd-value a { color: var(--white); transition: color 0.25s; }
+    .cd-value a:hover { color: var(--gold); }
+
+    .contact-social { display: flex; gap: 14px; margin-top: 40px; }
+    .social-btn {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(212,175,55,0.25);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+    .social-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--black); transform: translateY(-3px); }
+
+    /* FORM */
+    .inquiry-form-wrap {
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(212,175,55,0.18);
+      border-radius: var(--radius-xl);
+      padding: 48px 44px;
+    }
+    .form-title {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    .form-subtitle { font-size: 0.88rem; color: rgba(255,255,255,0.45); margin-bottom: 36px; }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 8px; }
+    .form-group.full { grid-column: span 2; }
+    .form-group label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(212,175,55,0.18);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--white);
+      outline: none;
+      transition: border-color 0.25s, background 0.25s;
+      width: 100%;
+    }
+    .form-group select option { background: var(--black); color: var(--white); }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      background: rgba(212,175,55,0.06);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-submit-wrap { margin-top: 8px; }
+    .form-submit-wrap .btn-primary { width: 100%; justify-content: center; font-size: 0.9rem; padding: 18px; }
+    .form-note { font-size: 0.75rem; color: rgba(255,255,255,0.3); text-align: center; margin-top: 14px; }
+
+    /* ═══════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════ */
+    #footer {
+      background: #0a0a0a;
+      border-top: 1px solid rgba(212,175,55,0.12);
+      padding: 80px 0 36px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.4fr;
+      gap: 56px;
+      margin-bottom: 56px;
+    }
+    .footer-brand {}
+    .footer-logo {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--gold);
+      letter-spacing: 0.2em;
+      margin-bottom: 6px;
+    }
+    .footer-tagline-text {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-style: italic;
+      color: rgba(212,175,55,0.6);
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+    .footer-brand-desc { font-size: 0.88rem; color: rgba(255,255,255,0.4); line-height: 1.8; max-width: 280px; }
+
+    .footer-col-title {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 24px;
+    }
+    .footer-links { display: grid; gap: 12px; }
+    .footer-links a {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.45);
+      transition: color 0.25s;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .footer-links a::before {
+      content: '—';
+      font-size: 0.7rem;
+      color: rgba(212,175,55,0.4);
+    }
+    .footer-links a:hover { color: var(--gold); }
+
+    .footer-newsletter input {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(212,175,55,0.18);
+      border-radius: 2px 0 0 2px;
+      padding: 12px 16px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      color: var(--white);
+      outline: none;
+      width: 100%;
+      transition: border-color 0.25s;
+    }
+    .footer-newsletter input:focus { border-color: var(--gold); }
+    .footer-newsletter input::placeholder { color: rgba(255,255,255,0.25); }
+    .newsletter-wrap { display: flex; margin-top: 16px; }
+    .newsletter-wrap input { flex: 1; border-radius: 2px 0 0 2px; border-right: none; }
+    .newsletter-btn {
+      background: var(--gold);
+      color: var(--black);
+      padding: 0 18px;
+      border-radius: 0 2px 2px 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: opacity 0.25s;
+    }
+    .newsletter-btn:hover { opacity: 0.85; }
+    .footer-newsletter-desc { font-size: 0.83rem; color: rgba(255,255,255,0.35); line-height: 1.7; }
+
+    .footer-bottom {
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 20px; flex-wrap: wrap;
+    }
+    .footer-copy { font-size: 0.8rem; color: rgba(255,255,255,0.3); }
+    .footer-copy span { color: var(--gold); }
+    .footer-bottom-links { display: flex; gap: 24px; }
+    .footer-bottom-links a { font-size: 0.8rem; color: rgba(255,255,255,0.3); transition: color 0.25s; }
+    .footer-bottom-links a:hover { color: var(--gold); }
+
+    /* ═══════════════════════════════════════════
+       FLOATING BUTTONS
+    ═══════════════════════════════════════════ */
+    .float-btns {
+      position: fixed;
+      right: 24px; bottom: 32px;
+      display: flex; flex-direction: column; gap: 14px;
+      z-index: 900;
+    }
+    .float-btn {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      transition: var(--transition);
+      position: relative;
+    }
+    .float-btn:hover { transform: scale(1.12) translateY(-3px); }
+    .float-btn-wa { background: #25D366; }
+    .float-btn-call { background: var(--maroon); border: 1.5px solid var(--gold); }
+    .float-btn::before {
+      content: attr(data-tooltip);
+      position: absolute;
+      right: calc(100% + 12px);
+      top: 50%; transform: translateY(-50%);
+      background: rgba(17,17,17,0.9);
+      color: var(--white);
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      border-radius: 4px;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s;
+    }
+    .float-btn:hover::before { opacity: 1; }
+
+    /* Pulse ring */
+    .pulse-ring {
+      position: absolute; inset: -4px;
+      border: 2px solid currentColor;
+      border-radius: 50%;
+      animation: pulseRing 2s ease-out infinite;
+      opacity: 0;
+    }
+    .float-btn-wa .pulse-ring { color: #25D366; }
+    .float-btn-call .pulse-ring { color: var(--gold); }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.5; }
+      100% { transform: scale(1.5); opacity: 0; }
+    }
+
+    /* Toast */
+    #toast {
+      position: fixed; bottom: 32px; left: 50%; transform: translateX(-50%);
+      background: rgba(17,17,17,0.95);
+      border: 1px solid var(--gold);
+      color: var(--white);
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      z-index: 9000;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+    #toast.show { opacity: 1; pointer-events: auto; }
+    #toast i { color: var(--gold); margin-right: 8px; }
+
+    /* ═══════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════ */
+    @media (max-width: 1100px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-steps { grid-template-columns: repeat(3, 1fr); }
+      .process-steps::before { display: none; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .hero-image-wrap { display: none; }
+      .hero-content { padding-top: 120px; padding-bottom: 60px; }
+      .hero-eyebrow { justify-content: center; }
+      .hero-ctas { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-image-wrap { max-width: 400px; margin: 0 auto; }
+      .why-grid { grid-template-columns: 1fr; }
+      .faq-inner { grid-template-columns: 1fr; }
+      .faq-visual { position: static; }
+      .contact-inner { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .section-pad { padding: 70px 0; }
+      .services-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: 1fr 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .about-values { grid-template-columns: 1fr; }
+      .ba-grid { grid-template-columns: 1fr; }
+      .inquiry-form-wrap { padding: 32px 24px; }
+      .trust-divider { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      .reveal, .reveal-left, .reveal-right { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ PRELOADER ═══ -->
+<div id="preloader" role="status" aria-label="Loading">
+  <div class="preloader-logo">ORO TALES</div>
+  <div class="preloader-bar"></div>
+</div>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+  <a href="#hero" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About Us</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#why" onclick="closeMobile()">Why Us</a>
+  <a href="#gallery" onclick="closeMobile()">Gallery</a>
+  <a href="#testimonials" onclick="closeMobile()">Testimonials</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</nav>
+
+<!-- ═══ NAVIGATION ═══ -->
+<header id="navbar" role="banner">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Oro Tales Home">
+        ORO TALES
+        <span>Jewelry Reconstruction Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero" aria-label="Hero banner">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-ornament hero-ornament-1" aria-hidden="true"></div>
+  <div class="hero-ornament hero-ornament-2" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span></span>
+          <em>Est. 2012 &nbsp;·&nbsp; Gurgaon, India</em>
+        </div>
+        <h1 class="hero-title">
+          Where Old Gold<br>
+          Finds Its <span class="accent">New Story</span>
+        </h1>
+        <p class="hero-subtitle">Premium Jewelry Reconstruction</p>
+        <p class="hero-desc">
+          We breathe new life into heirloom and vintage jewelry — transforming pieces you've outgrown into bespoke creations you'll treasure for generations.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn-primary">
+            <i class="fa-solid fa-gem" aria-hidden="true"></i>
+            Book a Consultation
+          </a>
+          <a href="#services" class="btn-outline">
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            Our Services
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">10+</div>
+            <div class="hero-stat-label">Years of Excellence</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">500+</div>
+            <div class="hero-stat-label">Pieces Transformed</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">100%</div>
+            <div class="hero-stat-label">Hallmarked Gold</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap" aria-hidden="true">
+        <div class="hero-image-bg"></div>
+        <div class="hero-image-gold-ring"></div>
+        <!-- 
+          REPLACE the src below with your chosen brand representative image.
+          Ideal: Professional studio photo, warm expression, neutral/elegant background.
+          Suggested free sources: Unsplash (search "jewelry woman elegant")
+        -->
+        <img
+          class="hero-model-img"
+          src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80&fit=crop&crop=top"
+          alt="Radhika — Founder & Chief Jewelry Artisan, Oro Tales"
+          loading="eager"
+        />
+        <div class="hero-badge hero-badge-left">
+          <div class="hero-badge-label">Certified</div>
+          <div class="hero-badge-value"><i class="fa-solid fa-award"></i> Hallmark</div>
+          <div class="hero-badge-sub">BIS Hallmarked Gold</div>
+        </div>
+        <div class="hero-badge hero-badge-right">
+          <div class="hero-badge-label">Customer Love</div>
+          <div class="hero-badge-value">★ 5.0</div>
+          <div class="hero-badge-sub">100+ Happy Clients</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══ TRUST BAR ═══ -->
+<div id="trust-bar" role="region" aria-label="Trust indicators">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-item reveal">
+        <div class="trust-icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></div>
+        <div class="trust-text-wrap">
+          <div class="trust-title">BIS Hallmarked</div>
+          <div class="trust-sub">Certified Purity</div>
+        </div>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item reveal" style="transition-delay:0.1s">
+        <div class="trust-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+        <div class="trust-text-wrap">
+          <div class="trust-title">10+ Years Trust</div>
+          <div class="trust-sub">Family Legacy Preserved</div>
+        </div>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item reveal" style="transition-delay:0.2s">
+        <div class="trust-icon"><i class="fa-solid fa-rotate" aria-hidden="true"></i></div>
+        <div class="trust-text-wrap">
+          <div class="trust-title">Zero Metal Loss</div>
+          <div class="trust-sub">Transparent Process</div>
+        </div>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item reveal" style="transition-delay:0.3s">
+        <div class="trust-icon"><i class="fa-solid fa-pencil-ruler" aria-hidden="true"></i></div>
+        <div class="trust-text-wrap">
+          <div class="trust-title">Bespoke Designs</div>
+          <div class="trust-sub">Uniquely Yours</div>
+        </div>
+      </div>
+      <div class="trust-divider" aria-hidden="true"></div>
+      <div class="trust-item reveal" style="transition-delay:0.4s">
+        <div class="trust-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+        <div class="trust-text-wrap">
+          <div class="trust-title">Post-Purchase Care</div>
+          <div class="trust-sub">Lifetime Relationship</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" class="section-pad" aria-label="About Oro Tales">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-img-placeholder" role="img" aria-label="Oro Tales jewelry workshop">
+          <i class="fa-solid fa-gem" aria-hidden="true"></i>
+          <span>Where Every Piece Has a Story</span>
+        </div>
+        <div class="about-years-badge" aria-label="Over 10 years of experience">
+          <div class="num">10+</div>
+          <div class="lbl">Years of<br>Excellence</div>
+        </div>
+      </div>
+
+      <div class="about-content reveal-right">
+        <div class="gold-line">
+          <span></span><em>Our Story</em>
+        </div>
+        <h2 class="section-title" style="margin-bottom:24px;">
+          Jewelry Reconstruction<br>
+          <em style="font-style:italic;color:var(--maroon);">Reimagined</em>
+        </h2>
+        <p class="about-desc">
+          Oro Tales was born from a simple but profound truth: the most meaningful jewelry you own is often the jewelry gathering dust in your drawer. We founded this studio to bridge the gap between sentimental value and wearable beauty.
+        </p>
+        <p class="about-desc">
+          Over a decade, we've helped hundreds of women across India transform inherited pieces — grandmother's bangles, mother's necklaces, vintage rings — into stunning contemporary designs that honor the past while expressing the present.
+        </p>
+
+        <div class="about-founder">
+          <div class="founder-avatar" aria-hidden="true">R</div>
+          <div>
+            <div class="founder-name">Radhika</div>
+            <div class="founder-title">Founder & Chief Artisan</div>
+          </div>
+        </div>
+
+        <div class="about-values">
+          <div class="about-value-item">
+            <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+            <span>Transparent pricing, no surprises</span>
+          </div>
+          <div class="about-value-item">
+            <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+            <span>Personalized design guidance</span>
+          </div>
+          <div class="about-value-item">
+            <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+            <span>Hallmarked, certified gold</span>
+          </div>
+          <div class="about-value-item">
+            <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+            <span>Competitive, lean pricing</span>
+          </div>
+          <div class="about-value-item">
+            <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+            <span>Heirloom value preserved</span>
+          </div>
+          <div class="about-value-item">
+            <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+            <span>Post-purchase assistance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services" class="section-pad" aria-label="Our services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div class="gold-line" style="justify-content:center;">
+        <span></span><em>What We Do</em><span></span>
+      </div>
+      <h2 class="section-title light">Our Specializations</h2>
+      <p class="services-desc">
+        From delicate repairs to complete transformations, every service is performed with the same standard of artisanal excellence.
+      </p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card reveal" style="transition-delay:0s">
+        <div class="service-icon"><i class="fa-solid fa-wrench" aria-hidden="true"></i></div>
+        <h3 class="service-name">Restoration & Repair</h3>
+        <p class="service-desc">Breathing life back into damaged, broken, or worn jewelry. We restore vintage and antique pieces to their original glory with expert craftsmanship.</p>
+        <a href="#contact" class="service-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+        <h3 class="service-name">Redesigning & Transformation</h3>
+        <p class="service-desc">Turn outdated pieces into contemporary masterpieces. Your old gold, reimagined through modern design language while preserving its sentimental soul.</p>
+        <a href="#contact" class="service-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></div>
+        <h3 class="service-name">Recasting & Remaking</h3>
+        <p class="service-desc">Completely reimagine the form. We melt and recast your gold into an entirely new piece — perfect for those who want a fresh start with familiar gold.</p>
+        <a href="#contact" class="service-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="service-card reveal" style="transition-delay:0.3s">
+        <div class="service-icon"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></div>
+        <h3 class="service-name">Bespoke Customization</h3>
+        <p class="service-desc">Design from your imagination. We craft entirely custom pieces incorporating your gold, your story, and your aesthetic — uniquely and completely yours.</p>
+        <a href="#contact" class="service-link">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY CHOOSE US ═══ -->
+<section id="why" class="section-pad" aria-label="Why choose Oro Tales">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="gold-line reveal">
+          <span></span><em>Why Oro Tales</em>
+        </div>
+        <h2 class="section-title reveal" style="margin-bottom:40px;">
+          The Oro Tales<br>Difference
+        </h2>
+        <div class="why-features">
+          <div class="why-feature reveal">
+            <div class="why-feature-icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></div>
+            <div>
+              <div class="why-feature-title">Complete Transparency</div>
+              <div class="why-feature-desc">Watch every step of your jewelry's transformation. We keep you informed from design consultation to final delivery with full metal accountability.</div>
+            </div>
+          </div>
+          <div class="why-feature reveal" style="transition-delay:0.1s">
+            <div class="why-feature-icon"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i></div>
+            <div>
+              <div class="why-feature-title">Competitive Pricing</div>
+              <div class="why-feature-desc">Low overhead, lean operations, and honest pricing. You get luxury quality without the retail markup. Your gold stays yours.</div>
+            </div>
+          </div>
+          <div class="why-feature reveal" style="transition-delay:0.2s">
+            <div class="why-feature-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+            <div>
+              <div class="why-feature-title">Personal Touch</div>
+              <div class="why-feature-desc">Work directly with Radhika, our founder, for personalized guidance through every design decision. No middlemen, just pure expertise.</div>
+            </div>
+          </div>
+          <div class="why-feature reveal" style="transition-delay:0.3s">
+            <div class="why-feature-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+            <div>
+              <div class="why-feature-title">BIS Hallmarked Output</div>
+              <div class="why-feature-desc">Every piece leaving our studio carries BIS hallmark certification — your guarantee of gold purity and our commitment to quality.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-right">
+        <div class="why-visual" role="region" aria-label="Client testimonial highlight">
+          <div class="why-visual-title">Trusted by<br><em>Discerning Women</em></div>
+          <div class="why-visual-sub">Across Delhi NCR & Beyond</div>
+          <div class="why-testimonial-mini">
+            <div class="why-stars">★★★★★</div>
+            <div class="why-quote">"Ms. Radhika is a lady of substance who made me feel so comfortable. Her forte to create beautiful designs out of old jewelry is just worth a praise."</div>
+            <div class="why-author">— Sona Jain, Verified Client</div>
+          </div>
+          <div class="why-certif">
+            <i class="fa-solid fa-award" aria-hidden="true"></i>
+            <span>10+ Years of Trusted Jewelry Craftsmanship</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══ -->
+<section id="process" class="section-pad" aria-label="Our process">
+  <div class="container">
+    <div class="process-header reveal">
+      <div class="gold-line" style="justify-content:center;">
+        <span></span><em>How It Works</em><span></span>
+      </div>
+      <h2 class="section-title">From Vision to Creation</h2>
+      <p style="color:var(--gray);margin-top:14px;font-size:1rem;">A seamless, five-step journey crafted around you</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-circle" aria-label="Step 1">1</div>
+        <h3 class="step-title">Consultation</h3>
+        <p class="step-desc">Share your old jewelry and vision. Radhika personally understands your story, style, and budget in a warm, no-pressure conversation.</p>
+      </div>
+      <div class="process-step reveal" style="transition-delay:0.1s">
+        <div class="step-circle" aria-label="Step 2">2</div>
+        <h3 class="step-title">Design</h3>
+        <p class="step-desc">We present design concepts tailored to your taste — from sketches to mood boards — until the vision is perfectly aligned.</p>
+      </div>
+      <div class="process-step reveal" style="transition-delay:0.2s">
+        <div class="step-circle" aria-label="Step 3">3</div>
+        <h3 class="step-title">Approval</h3>
+        <p class="step-desc">Review and approve the final design and pricing. Complete transparency at every stage. Your gold, your decision.</p>
+      </div>
+      <div class="process-step reveal" style="transition-delay:0.3s">
+        <div class="step-circle" aria-label="Step 4">4</div>
+        <h3 class="step-title">Crafting</h3>
+        <p class="step-desc">Our master artisans bring the design to life with meticulous attention, keeping you updated at every milestone.</p>
+      </div>
+      <div class="process-step reveal" style="transition-delay:0.4s">
+        <div class="step-circle" aria-label="Step 5">5</div>
+        <h3 class="step-title">Delivery</h3>
+        <p class="step-desc">Receive your hallmarked, certified masterpiece. Plus post-purchase care to ensure your jewelry remains flawless.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section id="gallery" class="section-pad" aria-label="Gallery of transformations">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <div class="gold-line" style="justify-content:center;">
+        <span></span><em>Our Work</em><span></span>
+      </div>
+      <h2 class="section-title light">Transformations Gallery</h2>
+      <p style="color:rgba(255,255,255,0.45);margin-top:14px;font-size:1rem;font-family:var(--font-display);font-style:italic;">
+        Every piece has a story. Every transformation, a new chapter.
+      </p>
+    </div>
+
+    <div class="gallery-grid" role="list">
+      <div class="gallery-item reveal g1" role="listitem">
+        <div class="gallery-item-placeholder">
+          <i class="fa-solid fa-ring" aria-hidden="true"></i>
+          <span>Ring Transformation<br>Gold Restoration</span>
+        </div>
+        <div class="gallery-overlay" aria-hidden="true">
+          <div class="gallery-overlay-text">Vintage Ring Redesigned</div>
+          <div class="gallery-overlay-sub">Recasting & Restoration</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal g2" style="transition-delay:0.05s" role="listitem">
+        <div class="gallery-item-placeholder">
+          <i class="fa-solid fa-gem" aria-hidden="true"></i>
+          <span>Necklace Reconstruction<br>Heirloom to Modern</span>
+        </div>
+        <div class="gallery-overlay" aria-hidden="true">
+          <div class="gallery-overlay-text">Heirloom Necklace Reborn</div>
+          <div class="gallery-overlay-sub">Redesigning & Transformation</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal g3" style="transition-delay:0.1s" role="listitem">
+        <div class="gallery-item-placeholder">
+          <i class="fa-solid fa-circle" aria-hidden="true"></i>
+          <span>Bangle to Bracelet<br>Contemporary Design</span>
+        </div>
+        <div class="gallery-overlay" aria-hidden="true">
+          <div class="gallery-overlay-text">Bangles to Statement Bracelet</div>
+          <div class="gallery-overlay-sub">Bespoke Customization</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal g4" style="transition-delay:0.15s" role="listitem">
+        <div class="gallery-item-placeholder">
+          <i class="fa-solid fa-star" aria-hidden="true"></i>
+          <span>Earring Revival<br>Antique to Elegant</span>
+        </div>
+        <div class="gallery-overlay" aria-hidden="true">
+          <div class="gallery-overlay-text">Antique Earrings Revived</div>
+          <div class="gallery-overlay-sub">Restoration & Repair</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal g5" style="transition-delay:0.2s" role="listitem">
+        <div class="gallery-item-placeholder">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i>
+          <span>Wedding Set<br>Custom Crafted</span>
+        </div>
+        <div class="gallery-overlay" aria-hidden="true">
+          <div class="gallery-overlay-text">Bridal Wedding Set</div>
+          <div class="gallery-overlay-sub">Bespoke Customization</div>
+        </div>
+      </div>
+      <div class="gallery-item reveal g6" style="transition-delay:0.25s" role="listitem">
+        <div class="gallery-item-placeholder">
+          <i class="fa-solid fa-crown" aria-hidden="true"></i>
+          <span>Heritage Maang Tikka<br>Modernized</span>
+        </div>
+        <div class="gallery-overlay" aria-hidden="true">
+          <div class="gallery-overlay-text">Heritage Maang Tikka</div>
+          <div class="gallery-overlay-sub">Redesigning & Transformation</div>
+        </div>
+      </div>
+    </div>
+    <p class="gallery-note reveal">
+      · Add your actual jewelry photos by replacing placeholder gallery items in the HTML ·
+    </p>
+
+    <div class="ba-grid">
+      <div class="ba-card reveal reveal-left">
+        <div class="ba-images">
+          <div class="ba-img-placeholder g1"><i class="fa-solid fa-ring" aria-hidden="true"></i></div>
+          <div class="ba-img-placeholder g2"><i class="fa-solid fa-gem" aria-hidden="true"></i></div>
+          <span class="ba-label ba-before">Before</span>
+          <span class="ba-label ba-after">After</span>
+        </div>
+        <div class="ba-info">
+          <div class="ba-title">Vintage Gold Ring → Contemporary Solitaire</div>
+          <div class="ba-desc">Client's 1980s chunky gold ring transformed into a sleek modern solitaire setting with diamond accent.</div>
+        </div>
+      </div>
+      <div class="ba-card reveal reveal-right">
+        <div class="ba-images">
+          <div class="ba-img-placeholder g5"><i class="fa-solid fa-circle" aria-hidden="true"></i></div>
+          <div class="ba-img-placeholder g4"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+          <span class="ba-label ba-before">Before</span>
+          <span class="ba-label ba-after">After</span>
+        </div>
+        <div class="ba-info">
+          <div class="ba-title">Grandmother's Bangles → Layered Necklace</div>
+          <div class="ba-desc">Three inherited gold bangles reimagined as a stunning layered necklace — heritage preserved, style reinvented.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials" class="section-pad" aria-label="Client testimonials">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <div class="gold-line" style="justify-content:center;">
+        <span></span><em>Client Stories</em><span></span>
+      </div>
+      <h2 class="section-title">What Our Clients Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <article class="testimonial-card reveal">
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="testimonial-text">"Oro Tales is one of the most professional studios I have come across. Radhika is a lady of substance who made me feel so comfortable in understanding and providing the best possible solutions for my jewelry. Her forte to create beautiful designs from old jewelry is just worth a praise. Most recommended."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="author-name">Sona Jain</div>
+            <div class="author-loc">Gurgaon · Verified Client</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card reveal" style="transition-delay:0.1s">
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="testimonial-text">"I wanted new jewelry made in exchange for old, and working with Radhika was very comfortable. She was forthright about budget and gave options accordingly. She kept updating me throughout — even during the pandemic — and delivered on time. My daughters' wedding jewelry turned out beautifully. Wishing you lots of success!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">A</div>
+          <div>
+            <div class="author-name">Alka Saigal</div>
+            <div class="author-loc">Delhi · Verified Client</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card reveal" style="transition-delay:0.2s">
+        <div class="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="testimonial-text">"Oro Tales is one of the most professional companies I've had the fortune to come across. Ms. Radhika takes a lot of care and time in explaining the whole process. Her expertise lies in creating beautiful designs by minimizing changes in existing pieces. I have been extremely satisfied and would highly recommend her."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">V</div>
+          <div>
+            <div class="author-name">Vandana Gurwara</div>
+            <div class="author-loc">Gurgaon · Verified Client</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section id="faq" class="section-pad" aria-label="Frequently asked questions">
+  <div class="container">
+    <div class="faq-inner">
+      <div class="faq-visual reveal-left" role="complementary">
+        <div class="faq-visual-title">Still Have<br><em>Questions?</em></div>
+        <p class="faq-visual-desc">We believe in complete transparency. If your question isn't answered here, Radhika is just a call away for a warm, no-obligation consultation.</p>
+        <div class="faq-contact-detail">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <span><a href="tel:9910996705" style="color:inherit">+91 9910996705</a></span>
+        </div>
+        <div class="faq-contact-detail">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          <span><a href="https://wa.me/919910996705" style="color:inherit">WhatsApp Us</a></span>
+        </div>
+        <div class="faq-contact-detail">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <span><a href="mailto:orotales@gmail.com" style="color:inherit">orotales@gmail.com</a></span>
+        </div>
+        <div class="faq-contact-detail">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <span>M-251, 2nd Floor, Mega Mall,<br>DLF Phase 1, Golf Course Road,<br>Gurgaon 122001</span>
+        </div>
+      </div>
+
+      <div class="faq-list reveal-right" role="list">
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+            What types of jewelry can you reconstruct?
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq1">
+            <p>We work with all types of gold jewelry — rings, necklaces, bangles, earrings, bracelets, maang tikkas, and more. Whether it's vintage, antique, heirloom, or modern, if it's gold, we can transform it.</p>
+          </div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+            Will I get back the same weight of gold?
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq2">
+            <p>Yes — complete metal accountability is our promise. We document the weight of your gold before and after, with complete transparency. Any minimal process-related loss (typical in recasting) is communicated upfront. You will never be surprised.</p>
+          </div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+            How long does the process take?
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq3">
+            <p>Timelines depend on complexity. Simple repairs typically take 3–7 days. Custom redesigns and full recasting generally take 2–4 weeks. We provide an estimated timeline at consultation and keep you updated throughout.</p>
+          </div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+            Do you provide BIS Hallmarking on finished pieces?
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq4">
+            <p>Absolutely. Every finished piece from Oro Tales is BIS Hallmarked, certifying the gold purity. This is our non-negotiable standard and your assurance of quality.</p>
+          </div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq5">
+            Can I get a discount on making charges?
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq5">
+            <p>We operate with lean overheads to offer you the most competitive pricing possible. We also offer regular promotions — subscribe to our newsletter for up to 10% monthly discounts on making charges.</p>
+          </div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq6">
+            How do I get started?
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq6">
+            <p>Simply fill out our inquiry form below, WhatsApp us, or give us a call. Radhika will personally connect with you to schedule a consultation — either at our Gurgaon studio or via video call for clients outside Delhi NCR.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT / FORM ═══ -->
+<section id="contact" class="section-pad" aria-label="Contact and inquiry form">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info reveal-left">
+        <div class="gold-line">
+          <span></span><em>Get in Touch</em>
+        </div>
+        <h2 class="section-title light">Begin Your<br>Jewelry Story</h2>
+        <p class="contact-tagline">
+          Fill in the form and Radhika will personally reach out within 24 hours for a warm, no-obligation consultation.
+        </p>
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+            <div>
+              <div class="cd-label">Phone & WhatsApp</div>
+              <div class="cd-value">
+                <a href="tel:9910996705">+91 99109 96705</a> &nbsp;·&nbsp;
+                <a href="tel:9350257871">+91 93502 57871</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <div>
+              <div class="cd-label">Email</div>
+              <div class="cd-value"><a href="mailto:orotales@gmail.com">orotales@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+            <div>
+              <div class="cd-label">Studio Address</div>
+              <div class="cd-value">M-251, 2nd Floor, Mega Mall,<br>DLF Phase 1, Golf Course Road,<br>Gurgaon, Haryana 122001</div>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
+            <div>
+              <div class="cd-label">Studio Hours</div>
+              <div class="cd-value">Mon – Sat · 10:00 AM – 7:00 PM</div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-social" role="list" aria-label="Social media links">
+          <a href="https://www.instagram.com/oro.tales/" class="social-btn" aria-label="Instagram" role="listitem" target="_blank" rel="noopener">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/orotales/" class="social-btn" aria-label="Facebook" role="listitem" target="_blank" rel="noopener">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="https://ro.pinterest.com/orotales6290/" class="social-btn" aria-label="Pinterest" role="listitem" target="_blank" rel="noopener">
+            <i class="fa-brands fa-pinterest-p" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/919910996705" class="social-btn" aria-label="WhatsApp" role="listitem" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- 
+        FORMSPREE SETUP:
+        1. Go to https://formspree.io and create a free account
+        2. Create a new form and copy your unique endpoint URL
+        3. Replace "YOUR_FORMSPREE_ID" in the action below with your actual ID
+           Example: action="https://formspree.io/f/xabc1234"
+      -->
+      <div class="inquiry-form-wrap reveal-right">
+        <div class="form-title">Request a Consultation</div>
+        <div class="form-subtitle">We'll respond within 24 hours</div>
+        <form
+          id="inquiryForm"
+          action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+          method="POST"
+          novalidate
+          aria-label="Jewelry inquiry form"
+        >
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Priya Sharma" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="priya@email.com" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="city">Your City *</label>
+              <input type="text" id="city" name="city" placeholder="Gurgaon" required autocomplete="address-level2" />
+            </div>
+            <div class="form-group full">
+              <label for="service">Service Required *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service…</option>
+                <option value="restoration-repair">Restoration & Repair</option>
+                <option value="redesigning-transformation">Redesigning & Transformation</option>
+                <option value="recasting-remake">Recasting & Remaking</option>
+                <option value="customization">Bespoke Customization</option>
+                <option value="consultation">General Consultation</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="datetime">Preferred Date & Time</label>
+              <input type="datetime-local" id="datetime" name="datetime" />
+            </div>
+            <div class="form-group full">
+              <label for="message">Tell Us About Your Jewelry</label>
+              <textarea id="message" name="message" placeholder="Describe the piece(s) you'd like to transform — type of jewelry, current condition, and your vision for what it could become…"></textarea>
+            </div>
+          </div>
+          <div class="form-submit-wrap">
+            <button type="submit" class="btn-primary" aria-label="Submit consultation request">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Send My Inquiry
+            </button>
+          </div>
+          <p class="form-note">
+            <i class="fa-solid fa-lock" style="color:var(--gold-d)" aria-hidden="true"></i>
+            Your information is private and secure. We never share your details.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">ORO TALES</div>
+        <div class="footer-tagline-text">Where Old Gold Finds Its New Story</div>
+        <p class="footer-brand-desc">
+          Premium jewelry reconstruction, restoration, and customization studio in Gurgaon. Trusted by families across India for over a decade to transform heirloom gold into contemporary masterpieces.
+        </p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <nav class="footer-links" aria-label="Services navigation">
+          <a href="#services">Restoration & Repair</a>
+          <a href="#services">Redesigning & Transformation</a>
+          <a href="#services">Recasting & Remaking</a>
+          <a href="#services">Bespoke Customization</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <nav class="footer-links" aria-label="Quick links navigation">
+          <a href="#about">About Us</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#testimonials">Client Stories</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">Get Updates</div>
+        <p class="footer-newsletter-desc">Subscribe for exclusive design inspiration and up to 10% monthly discounts on making charges.</p>
+        <div class="newsletter-wrap">
+          <input type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+          <button class="newsletter-btn" aria-label="Subscribe to newsletter">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        © 2025 <span>Oro Tales</span>. All rights reserved. Crafted with ♡ in Gurgaon.
+      </div>
+      <nav class="footer-bottom-links" aria-label="Legal links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ FLOATING BUTTONS ═══ -->
+<div class="float-btns" role="complementary" aria-label="Quick contact buttons">
+  <a
+    href="https://wa.me/919910996705?text=Hello%20Oro%20Tales!%20I%20would%20like%20to%20know%20more%20about%20your%20jewelry%20reconstruction%20services."
+    class="float-btn float-btn-wa"
+    target="_blank" rel="noopener"
+    aria-label="Chat on WhatsApp"
+    data-tooltip="WhatsApp Us"
+  >
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span class="pulse-ring" aria-hidden="true"></span>
+  </a>
+  <a
+    href="tel:9910996705"
+    class="float-btn float-btn-call"
+    aria-label="Call Oro Tales"
+    data-tooltip="Call Now"
+  >
+    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    <span class="pulse-ring" aria-hidden="true"></span>
+  </a>
+</div>
+
+<!-- Toast notification -->
+<div id="toast" role="status" aria-live="polite">
+  <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+  <span id="toastMsg">Thank you! We'll be in touch soon.</span>
+</div>
+
+<script>
+  /* ── Preloader ── */
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('preloader').classList.add('hide');
+    }, 1600);
+  });
+
+  /* ── Navbar scroll ── */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  /* ── Mobile menu ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  /* ── Scroll reveal ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+    revealObserver.observe(el);
+  });
+
+  /* ── FAQ accordion ── */
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isActive = btn.classList.contains('active');
+      // Close all
+      document.querySelectorAll('.faq-question').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-expanded', 'false');
+        const ans = document.getElementById(b.getAttribute('aria-controls'));
+        if (ans) ans.classList.remove('open');
+      });
+      // Open clicked if wasn't active
+      if (!isActive) {
+        btn.classList.add('active');
+        btn.setAttribute('aria-expanded', 'true');
+        const ans = document.getElementById(btn.getAttribute('aria-controls'));
+        if (ans) ans.classList.add('open');
+      }
+    });
+  });
+
+  /* ── Form submission ── */
+  const form = document.getElementById('inquiryForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const action = form.getAttribute('action');
+    // If Formspree ID not yet set, show demo toast
+    if (action.includes('YOUR_FORMSPREE_ID')) {
+      showToast('⚠️ Please connect Formspree in the form action URL.', 4000);
+      return;
+    }
+    const btn = form.querySelector('button[type=submit]');
+    const origText = btn.innerHTML;
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending…';
+    btn.disabled = true;
+    try {
+      const data = new FormData(form);
+      const res = await fetch(action, {
+        method: 'POST', body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        form.reset();
+        showToast('✓ Inquiry sent! Radhika will contact you within 24 hours.', 5000);
+      } else {
+        showToast('Something went wrong. Please WhatsApp or call us directly.', 4000);
+      }
+    } catch {
+      showToast('Network error. Please try WhatsApp or call us directly.', 4000);
+    } finally {
+      btn.innerHTML = origText;
+      btn.disabled = false;
+    }
+  });
+
+  /* ── Toast ── */
+  function showToast(msg, duration = 3500) {
+    const toast = document.getElementById('toast');
+    document.getElementById('toastMsg').textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), duration);
+  }
+
+  /* ── Active nav highlight on scroll ── */
+  const sections = document.querySelectorAll('section[id], div[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const sectionObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(link => {
+          link.style.color = link.getAttribute('href') === `#${id}`
+            ? 'var(--gold)' : '';
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => sectionObserver.observe(s));
+</script>
+</body>
+</html>
